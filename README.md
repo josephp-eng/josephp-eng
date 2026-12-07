@@ -2,8 +2,6 @@
 
 I'm a Robotics Engineering student at **Michigan Technological University** (B.S., graduating December 2026) who likes building robots from the frame up: mechanical design, wiring, embedded firmware, and the software that ties it all together. My internships covered computer vision for industrial machines, PLC programming, and FANUC robot cell integration.
 
-🔭 **Looking for:** a Spring 2027 role in R&D, mechatronics, or hardware prototyping.
-
 ---
 
 ## About Me
